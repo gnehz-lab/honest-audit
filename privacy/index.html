@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Honest Audit</title>
+<style>
+:root { --bg:#fff; --text:#222; --muted:#5c5c5c; --line:#e6e6e6; --tint:#0066cc; --max:40rem; }
+* { box-sizing:border-box; }
+html,body { margin:0; background:var(--bg); color:var(--text);
+  font:16px/1.55 system-ui,-apple-system,Segoe UI,Inter,sans-serif; }
+header { border-bottom:1px solid var(--line); }
+header .inner, main, footer .inner { max-width:var(--max); margin:0 auto; padding:1rem 1.25rem; }
+header .brand { font-weight:700; color:inherit; text-decoration:none; font-size:1.05rem; }
+nav { display:flex; gap:1rem; margin-top:.4rem; }
+nav a { color:var(--tint); text-decoration:none; }
+nav a:hover, main a:hover { text-decoration:underline; }
+main { padding-top:1.75rem; padding-bottom:3rem; }
+h1 { font-size:1.7rem; letter-spacing:-.02em; margin:.2rem 0 1rem; }
+h2 { font-size:1.15rem; margin:1.75rem 0 .6rem; }
+p, ul { color:var(--text); }
+.muted, footer { color:var(--muted); }
+.lede { font-size:1.05rem; }
+.card { border:1px solid var(--line); border-radius:12px; padding:1rem 1.1rem; margin:1.25rem 0; }
+.card a.btn { display:inline-block; margin-top:.5rem; background:var(--tint); color:#fff;
+  text-decoration:none; padding:.45rem .85rem; border-radius:8px; font-weight:600; }
+.card a.btn:hover { text-decoration:none; opacity:.92; }
+code { font-size:.9em; background:#f4f4f4; padding:.1em .35em; border-radius:4px; }
+footer { border-top:1px solid var(--line); font-size:.9rem; }
+footer .inner { padding:1.25rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <a class="brand" href="/honest-audit/">Honest Audit</a>
+    <nav>
+      <a href="/honest-audit/">Home</a>
+      <a href="/honest-audit/privacy/" aria-current="page">Privacy</a>
+      <a href="/honest-audit/refund/">Refunds</a>
+    </nav>
+  </div>
+</header>
+<main>
+<h1>Privacy Policy</h1>
+<p>Effective date: 2 December 2026</p>
+<p>This policy describes how the Honest Audit Framer plugin (“the plugin”) handles information. The plugin is a read-only tool that runs inside the Framer editor. It does not change your Framer project.</p>
+<p>If we update this policy, we will change the effective date above. This policy is published at <a href="https://gnehz-lab.github.io/honest-audit/privacy/.">https://gnehz-lab.github.io/honest-audit/privacy/.</a></p>
+<h2>1. Who we are</h2>
+<p>Honest Audit is an independent plugin for Framer, sold as a free Marketplace install with an optional paid Pro license.</p>
+<p>Contact: <a href="mailto:zhgairdrop@gmail.com">zhgairdrop@gmail.com</a></p>
+<p>Framer, Inc. is not the operator of this plugin and does not process payments for it. Payhip processes Pro checkout if you buy a license.</p>
+<h2>2. What the plugin does with your project</h2>
+<p>The plugin reads information that is already visible in your Framer project so it can report issues: page paths, image alt text, links, text-style heading tags, CMS fields, and redirects.</p>
+<p>That project data is processed <strong>in your browser, in the plugin panel</strong>. The plugin does not upload your canvas, CMS content, or Framer project file to our servers for scanning.</p>
+<p>The plugin may store small preferences on your device (for example, the language switch) using the browser’s local storage for the plugin origin. If you later activate Pro, the license key you paste may also be stored there so you do not have to enter it every time.</p>
+<h2>3. Network requests the plugin may make</h2>
+<p>Depending on the options you turn on, the plugin may make requests <strong>directly from your browser</strong>:</p>
+<ul><li><strong>Published or staging site (Pro, when enabled).</strong> The plugin requests pages of your published Framer site (or the staging URL Framer provides) to read title, meta description, H1, canonical, og:image, and robots/noindex. Those requests go to your site’s public URL, not to us. The data reflects the last publish, not unpublished canvas edits. If the browser is blocked from reading a page (for example by CORS, a password, or an unpublished site), the plugin reports that failure in the results. You may optionally paste a path / title / description table yourself; that table stays in the plugin panel unless you export it.</li><li><strong>External links (Pro, when enabled).</strong> The plugin requests destination URLs that already appear in your project, to see whether they respond. It does not send cookies or a special referrer, and it does not send the rest of your project with those requests. Some destinations block the browser from reading a status code; those links are marked for you to verify by hand. There is no third-party crawling proxy in the plugin.</li><li><strong>License activation and re-check (Pro).</strong> When you paste a license key, and then about once every 7 days when you open the plugin, it sends the license key and the product name (<code>honest-audit</code>) to our license-verification service (a small Cloudflare Worker), which asks Payhip whether the key is valid. It does not send your Framer project, page content, or your Framer account. The service returns only whether the key is valid. The key and the time of the last successful check are stored in your browser’s local storage for the plugin (not in your Framer project, so they are not shared with collaborators or copied when a project is duplicated). If the service cannot be reached, Pro keeps working for a limited offline grace period and then turns off until the next successful check. Payhip already has the email address you used at checkout.</li></ul>
+<p>The free canvas checks (alt text, internal links, inferred H1, export) do not require those published-site, external-link, or license requests.</p>
+<p>We do not use a third-party analytics SDK in the plugin. We do not use your project content to train models.</p>
+<h2>4. If you buy Pro</h2>
+<p>Checkout is handled by Payhip, not by Framer and not by the plugin itself. Payhip will collect the information it needs to take payment and deliver a license key, typically your email address and payment details handled by Payhip and its payment providers (such as PayPal or a card processor). Their own privacy policy applies to that checkout.</p>
+<p>We may receive, from Payhip, the information sellers normally receive to fulfil an order (for example, your email address and that a license key was issued or later disabled after a refund). We use that only to support your license, answer support mail, and handle refunds.</p>
+<h2>5. Exports and reports</h2>
+<p>If you copy or download a Markdown or CSV report, that file is created on your device. We do not receive a copy unless you choose to send it to us (for example, attached to a support email).</p>
+<h2>6. Children</h2>
+<p>The plugin is intended for people who already use Framer to build websites. It is not directed at children.</p>
+<h2>7. Your choices</h2>
+<ul><li>You can close the plugin at any time.</li><li>You can leave published-site and external-link checks turned off.</li><li>You can clear the plugin’s local storage in the browser if you want to remove a saved language preference or a saved license key.</li><li>You can request a Pro refund as described in the Refund Policy (<a href="https://gnehz-lab.github.io/honest-audit/refund/">https://gnehz-lab.github.io/honest-audit/refund/</a>). After a refund, Payhip disables the license key.</li></ul>
+<p>To ask a privacy question, or to ask what seller-side information we have about a purchase, email <a href="mailto:zhgairdrop@gmail.com">zhgairdrop@gmail.com</a>.</p>
+<h2>8. International users</h2>
+<p>The plugin runs in your browser. If you buy Pro, Payhip and its payment providers may process checkout data in the regions they operate in. The license-verification service runs on Cloudflare’s network and may be served from a data center outside your country that is not in your country. We do not sell your personal information.</p>
+<h2>9. Changes</h2>
+<p>If the way the plugin handles information changes in a material way (for example, if a license-verification server is added, or if we ever introduced optional telemetry), we will update this policy and the effective date before that change is shipped.</p>
+</main>
+<footer>
+  <div class="inner">
+    Honest Audit is an independent Framer plugin.
+    Support: <a href="mailto:zhgairdrop@gmail.com">zhgairdrop@gmail.com</a>
+  </div>
+</footer>
+</body>
+</html>
